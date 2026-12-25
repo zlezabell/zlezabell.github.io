@@ -1,0 +1,803 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天美麻辣豆腐传媒_短视频内容策划_品牌影像制作公司</title>
+<meta name="description" content="天美麻辣豆腐传媒是一家专注短视频内容策划、品牌影像制作与达人账号运营的传媒公司，提供创意脚本、拍摄制作、分发投放与数据复盘的一站式内容服务。">
+<meta name="keywords" content="天美麻辣豆腐传媒,短视频内容策划,品牌影像制作,达人账号运营">
+<link rel="canonical" href="https://www.tianmei-mala.cn/">
+<meta property="og:title" content="天美麻辣豆腐传媒_短视频内容策划_品牌影像制作公司">
+<meta property="og:description" content="天美麻辣豆腐传媒专注短视频内容策划、品牌影像制作与达人账号运营，从创意到分发的一站式内容服务。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "天美麻辣豆腐传媒",
+  "alternateName": "天美麻辣豆腐传媒短视频内容中心",
+  "url": "https://www.tianmei-mala.cn/",
+  "logo": "https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=200&q=60",
+  "description": "天美麻辣豆腐传媒是一家以短视频内容策划、品牌影像制作与达人账号运营为核心业务的传媒机构。",
+  "foundingDate": "2016-04-18",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "成都市",
+    "addressRegion": "四川省",
+    "addressCountry": "CN"
+  },
+  "sameAs": [
+    "https://weibo.com/tianmeimaladoufu",
+    "https://www.douyin.com/"
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "商务合作",
+    "email": "hello@tianmei-mala.cn",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#c8321f;
+  --brand-deep:#8f1f12;
+  --brand-warm:#f0913a;
+  --ink:#1d1b22;
+  --ink-soft:#4a4653;
+  --line:#e6e2ea;
+  --bg:#f7f5f9;
+  --bg-alt:#ffffff;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(40,20,30,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.01em}
+h1{font-size:clamp(1.6rem,4.2vw,2.7rem)}
+h2{font-size:clamp(1.3rem,3vw,2rem)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(1180px,92%);margin:0 auto}
+
+/* ===== Header ===== */
+.header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.93);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.05rem;color:var(--ink);
+  letter-spacing:.02em;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:2.2rem;height:2.2rem;flex:0 0 auto;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-warm));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(200,50,31,.28);
+}
+.logo-text small{display:block;font-size:.62rem;font-weight:500;color:var(--ink-soft);letter-spacing:.16em}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .6rem;cursor:pointer;color:var(--ink);
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:currentColor;margin:4px 0;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.nav{display:flex;align-items:center;gap:1.1rem;flex-wrap:wrap}
+.nav a{
+  color:var(--ink-soft);font-size:.95rem;font-weight:500;padding:.25rem 0;
+  border-bottom:2px solid transparent;transition:.2s;
+}
+.nav a:hover,.nav a:focus-visible{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+.nav .nav-cta{
+  background:var(--brand);color:#fff;padding:.5rem 1.05rem;border-radius:999px;
+  border-bottom:none;box-shadow:0 6px 16px rgba(200,50,31,.3);
+}
+.nav .nav-cta:hover,.nav .nav-cta:focus-visible{background:var(--brand-deep);color:#fff}
+
+/* ===== Buttons ===== */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.7rem 1.4rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s ease;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(200,50,31,.26)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.btn-sm{padding:.4rem .9rem;font-size:.85rem}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(60% 80% at 88% 8%,rgba(240,145,58,.22),transparent 60%),
+    radial-gradient(55% 70% at 6% 92%,rgba(200,50,31,.18),transparent 60%),
+    linear-gradient(160deg,#fff 0%,var(--bg) 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3.2rem);align-items:center;
+}
+.hero-kicker{
+  display:inline-block;background:rgba(200,50,31,.1);color:var(--brand-deep);
+  font-size:.8rem;font-weight:600;letter-spacing:.1em;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative;white-space:nowrap}
+.hero-lead{color:var(--ink-soft);font-size:1.02rem;max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.4rem 0 1.6rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem}
+.hero-stats li b{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.2}
+.hero-stats li span{font-size:.82rem;color:var(--ink-soft)}
+.hero-figure{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(29,27,34,.72);color:#fff;
+  font-size:.8rem;padding:.4rem .8rem;border-radius:10px;backdrop-filter:blur(6px);
+}
+
+/* ===== Section base ===== */
+.section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-alt{background:var(--bg-alt)}
+.section-head{max-width:46em;margin-bottom:2rem}
+.section-head .tag{
+  color:var(--brand);font-weight:700;font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;
+}
+.section-head p{color:var(--ink-soft);margin:0}
+
+/* ===== Cards grid ===== */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:0 2px 10px rgba(40,20,30,.04);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:rgba(200,50,31,.35)}
+.card h3{margin-bottom:.5rem}
+.card p{color:var(--ink-soft);font-size:.94rem;margin-bottom:1rem}
+.icon-chip{
+  width:2.8rem;height:2.8rem;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,rgba(200,50,31,.12),rgba(240,145,58,.16));
+  color:var(--brand-deep);font-size:1.3rem;margin-bottom:.9rem;flex:none;
+}
+
+/* ===== Work / filter ===== */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.2s;
+  font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(200,50,31,.25)}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .9rem;
+}
+.search-box input{
+  border:none;outline:none;font-family:inherit;font-size:.9rem;width:11rem;background:transparent;color:var(--ink);
+}
+.search-box input::placeholder{color:#9b97a4}
+.search-box:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px rgba(200,50,31,.12)}
+.empty-hint{display:none;color:var(--ink-soft);padding:1.4rem;text-align:center;border:1px dashed var(--line);border-radius:var(--radius)}
+.work-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease;
+}
+.work-item:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.work-item img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.work-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.work-body .meta{font-size:.78rem;color:var(--brand);font-weight:600;letter-spacing:.08em;margin-bottom:.35rem}
+.work-body h3{font-size:1.05rem;margin-bottom:.4rem}
+.work-body p{font-size:.9rem;color:var(--ink-soft);margin-bottom:1rem;flex:1}
+.work-actions{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
+.act-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.34rem .8rem;
+  font-size:.82rem;color:var(--ink-soft);cursor:pointer;transition:.2s;font-family:inherit;
+}
+.act-btn:hover{border-color:var(--brand);color:var(--brand)}
+.act-btn.liked{background:rgba(200,50,31,.1);border-color:var(--brand);color:var(--brand-deep);font-weight:600}
+.act-btn.saved{background:rgba(240,145,58,.16);border-color:var(--brand-warm);color:#8a4a0d;font-weight:600}
+
+/* ===== About split ===== */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.checklist li{
+  position:relative;padding-left:1.7rem;margin-bottom:.7rem;color:var(--ink-soft);font-size:.95rem;
+}
+.checklist li::before{
+  content:"✔";position:absolute;left:0;top:0;color:var(--brand);font-weight:700;font-size:.9rem;
+}
+
+/* ===== Timeline ===== */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px dashed rgba(200,50,31,.35)}
+.timeline li{position:relative;margin-bottom:1.6rem}
+.timeline li::before{
+  content:"";position:absolute;left:calc(-1.6rem - 7px);top:.55rem;width:12px;height:12px;
+  background:var(--brand);border-radius:50%;box-shadow:0 0 0 4px rgba(200,50,31,.14);
+}
+.timeline b{display:block;color:var(--brand-deep);font-size:.9rem;letter-spacing:.05em}
+.timeline p{margin:.2rem 0 0;color:var(--ink-soft);font-size:.93rem}
+
+/* ===== FAQ ===== */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;font-family:inherit;
+}
+.faq-q .plus{color:var(--brand);font-weight:700;transition:transform .25s}
+.faq-q[aria-expanded="true"] .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-soft);font-size:.93rem}
+.faq-a-inner{padding:0 1.2rem 1.1rem}
+
+/* ===== CTA band ===== */
+.cta-band{
+  background:linear-gradient(130deg,var(--brand-deep),var(--brand) 55%,var(--brand-warm));
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,5vw,3rem);
+  display:flex;flex-wrap:wrap;gap:1.4rem;align-items:center;justify-content:space-between;
+  box-shadow:0 18px 44px rgba(143,31,18,.28);
+}
+.cta-band h2{color:#fff;margin-bottom:.4rem}
+.cta-band p{color:rgba(255,255,255,.88);margin:0;max-width:36em}
+.cta-band .btn-ghost{background:#fff;border-color:transparent;color:var(--brand-deep)}
+.cta-band .btn-ghost:hover{background:#ffe9d9}
+
+/* ===== Footer ===== */
+.footer{background:#1d1b22;color:#c9c5d2;padding:clamp(2.2rem,5vw,3.4rem) 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+.footer a{color:#c9c5d2;font-size:.92rem}
+.footer a:hover{color:#fff}
+.footer li{margin-bottom:.5rem}
+.footer .logo{color:#fff;margin-bottom:.8rem}
+.footer .logo-text small{color:#9a95a6}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  font-size:.82rem;color:#8e899c;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* ===== Toast ===== */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:rgba(29,27,34,.92);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== Back to top ===== */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(200,50,31,.35);opacity:0;pointer-events:none;transition:.25s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px)}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{order:-1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;padding:.6rem 5%;
+    max-height:0;overflow:hidden;transition:max-height .3s ease;box-shadow:var(--shadow);
+  }
+  .nav.open{max-height:420px;padding:.6rem 5% 1rem}
+  .nav a{padding:.75rem 0;border-bottom:1px solid var(--line);border-radius:0}
+  .nav a:hover{border-bottom-color:var(--line)}
+  .nav .nav-cta{text-align:center;margin-top:.6rem;border-bottom:none}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;width:auto}
+  .cta-band{flex-direction:column;align-items:flex-start}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="header">
+  <div class="container header-inner">
+    <a class="logo" href="#home" aria-label="天美麻辣豆腐传媒 首页">
+      <span class="logo-mark" aria-hidden="true">麻</span>
+      <span class="logo-text">天美麻辣豆腐传媒<small>CONTENT STUDIO</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#services">内容服务</a>
+      <a href="#works">代表作品</a>
+      <a href="#about">关于我们</a>
+      <a href="#process">合作流程</a>
+      <a href="#faq">常见问题</a>
+      <a class="nav-cta" href="#contact">预约沟通</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-kicker">短视频内容与品牌影像</span>
+        <h1>天美麻辣豆腐传媒：让<em>内容</em>自带动销力的影像团队</h1>
+        <p class="hero-lead">天美麻辣豆腐传媒成立于 2016 年，以城市内容工作室为起点，逐步形成策划、拍摄、剪辑、投放与复盘的一体化能力。我们相信，一条好的内容既能被看见，也能被记住。团队坚持真实表达与稳定产出，把每一次拍摄都当作品牌长期资产的一部分。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看代表作品</a>
+          <a class="btn btn-ghost" href="#contact">获取内容方案</a>
+        </div>
+        <ul class="hero-stats">
+          <li><b>9</b><span>年内容制作经验</span></li>
+          <li><b>2600+</b><span>累计交付成片</span></li>
+          <li><b>38</b><span>长期合作品牌</span></li>
+          <li><b>92%</b><span>客户续约比例</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=900&q=70" alt="天美麻辣豆腐传媒摄影棚内工作人员正在进行短视频拍摄与灯光调试" loading="eager" width="900" height="675">
+        <figcaption class="hero-badge">内容现场 · 成都内容制作基地</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section section-alt" id="services">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">内容服务</span>
+        <h2>围绕内容全链路的能力配置</h2>
+        <p>天美麻辣豆腐传媒把内容生产拆解为可复用的方法，而不是一次次从零开始。我们从选题洞察出发，到视觉风格、拍摄执行、后期节奏与投放反馈，形成闭环协作。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="icon-chip" aria-hidden="true">✦</span>
+          <h3>短视频内容策划</h3>
+          <p>基于用户问题与搜索场景整理选题池，为品牌设计可持续更新的栏目结构，明确每条内容的开场钩子、信息节奏与收尾引导，减少无效拍摄。</p>
+        </article>
+        <article class="card">
+          <span class="icon-chip" aria-hidden="true">◐</span>
+          <h3>品牌影像制作</h3>
+          <p>覆盖品牌片、产品片与人物专访三类影像形态。从分镜脚本、美术置景到调色混音，统一视觉语言，让不同平台输出的内容保持一致的品牌气质。</p>
+        </article>
+        <article class="card">
+          <span class="icon-chip" aria-hidden="true">◎</span>
+          <h3>达人账号运营</h3>
+          <p>协助品牌与创作者搭建账号内容档案，梳理人设标签与更新节奏，配合月度选题会与数据复盘，把单条爆款沉淀为可复制的内容模型。</p>
+        </article>
+        <article class="card">
+          <span class="icon-chip" aria-hidden="true">▣</span>
+          <h3>剪辑与后期包装</h3>
+          <p>以观看习惯为导向设计节奏，字幕、音效与转场保持克制。同一素材可延展出长短两个版本，适配信息流与主页展示的不同需求。</p>
+        </article>
+        <article class="card">
+          <span class="icon-chip" aria-hidden="true">◈</span>
+          <h3>内容分发与投放</h3>
+          <p>结合平台规则制定发布节奏，针对不同人群准备差异化封面与标题，并通过测试组对比验证，让预算流向表现更稳定的内容方向。</p>
+        </article>
+        <article class="card">
+          <span class="icon-chip" aria-hidden="true">◇</span>
+          <h3>数据复盘与优化</h3>
+          <p>每次合作结束后提供结构化复盘，包括完播率、互动结构与评论语义分析，形成下一阶段可直接使用的选题与脚本优化建议。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works -->
+  <section class="section" id="works">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">代表作品</span>
+        <h2>近期内容项目与成果</h2>
+        <p>以下项目均来自天美麻辣豆腐传媒的实际交付记录，覆盖餐饮、生活方式与本地文旅方向。点击标签可筛选，也可以搜索关键词查找对应类型。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="餐饮" aria-pressed="false">餐饮</button>
+        <button class="chip" data-filter="生活方式" aria-pressed="false">生活方式</button>
+        <button class="chip" data-filter="文旅" aria-pressed="false">文旅</button>
+        <button class="chip" data-filter="人物" aria-pressed="false">人物</button>
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="workSearch" placeholder="搜索项目名称或关键词" aria-label="搜索作品">
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="workList">
+        <article class="work-item" data-cat="餐饮" data-key="椒麻小馆 系列短片 探店 品牌">
+          <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=700&q=70" alt="椒麻小馆系列短片拍摄现场，厨师在开放式厨房完成菜品摆盘" loading="lazy">
+          <div class="work-body">
+            <div class="meta">餐饮 · 系列短片</div>
+            <h3>椒麻小馆：十二道家常味的镜头语言</h3>
+            <p>以节气为线索拍摄 12 条竖版短片，突出锅气与手艺细节。首月账号平均完播率提升至 41%，门店到店咨询量明显增加。</p>
+            <div class="work-actions">
+              <button class="act-btn like-btn" type="button" aria-pressed="false">♥ 喜欢 <b data-count="186">186</b></button>
+              <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-item" data-cat="生活方式" data-key="家居 生活 好物 开箱 生活方式">
+          <img src="https://images.unsplash.com/photo-1484101403633-562f891dc89a?auto=format&fit=crop&w=700&q=70" alt="家居生活方式内容拍摄，阳光照进客厅呈现木质收纳产品" loading="lazy">
+          <div class="work-body">
+            <div class="meta">生活方式 · 场景内容</div>
+            <h3>木作日常：把收纳产品放进真实生活</h3>
+            <p>放弃棚拍重布光，改用自然光与日常动线，让产品在真实使用中被理解。单条内容带来 3.2 万次收藏，评论区咨询转化显著。</p>
+            <div class="work-actions">
+              <button class="act-btn like-btn" type="button" aria-pressed="false">♥ 喜欢 <b data-count="142">142</b></button>
+              <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-item" data-cat="文旅" data-key="城市 文旅 街区 纪录片 慢生活">
+          <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=700&q=70" alt="城市街区文旅内容拍摄，傍晚街道亮起暖色灯光与行人剪影" loading="lazy">
+          <div class="work-body">
+            <div class="meta">文旅 · 城市影像</div>
+            <h3>街巷之间：三分钟读懂一座老城的日常</h3>
+            <p>用三个普通人的一天串起街区叙事，摆脱景点罗列。成片在本地平台获得超过 20 万次播放，被多家商户自发转发。</p>
+            <div class="work-actions">
+              <button class="act-btn like-btn" type="button" aria-pressed="false">♥ 喜欢 <b data-count="231">231</b></button>
+              <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-item" data-cat="人物" data-key="人物 专访 手艺人 纪录片 从业者">
+          <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=700&q=70" alt="人物专访拍摄现场，手艺人正在工作台前专注打磨器物" loading="lazy">
+          <div class="work-body">
+            <div class="meta">人物 · 深度专访</div>
+            <h3>一百天：手艺人的慢工与快时代</h3>
+            <p>跟拍三位手艺人 100 天的创作过程，用同期声与细节特写取代旁白。项目成为品牌年度内容资产的核心素材库。</p>
+            <div class="work-actions">
+              <button class="act-btn like-btn" type="button" aria-pressed="false">♥ 喜欢 <b data-count="97">97</b></button>
+              <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-item" data-cat="餐饮" data-key="茶饮 新品 上市 视觉 餐饮">
+          <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=700&q=70" alt="茶饮新品拍摄中，饮品杯在窗边台面上呈现水汽与光影" loading="lazy">
+          <div class="work-body">
+            <div class="meta">餐饮 · 新品视觉</div>
+            <h3>一杯的四季：季节性饮品的十五种呈现</h3>
+            <p>以冰块、水汽与光线为核心视觉元素，为季度新品准备 15 条可轮换素材，配合发布节奏在两周内完成分发排布。</p>
+            <div class="work-actions">
+              <button class="act-btn like-btn" type="button" aria-pressed="false">♥ 喜欢 <b data-count="128">128</b></button>
+              <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-item" data-cat="生活方式" data-key="运动 户外 通勤 生活方式 创作者">
+          <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=700&q=70" alt="创作者在城市户外进行跑步训练，进行运动主题短视频拍摄" loading="lazy">
+          <div class="work-body">
+            <div class="meta">生活方式 · 创作者共创</div>
+            <h3>城市跑道：把训练过程拍成可跟练的内容</h3>
+            <p>与本地跑步创作者合作，设计可跟练的节奏与字幕提示，形成系列更新机制，帮助账号稳定输出并获得品牌长期赞助。</p>
+            <div class="work-actions">
+              <button class="act-btn like-btn" type="button" aria-pressed="false">♥ 喜欢 <b data-count="164">164</b></button>
+              <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">暂时没有匹配的作品，试试其他关键词或切换筛选条件。</p>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section section-alt" id="about">
+    <div class="container">
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=800&q=70" alt="天美麻辣豆腐传媒团队在会议室讨论短视频选题与分镜脚本" loading="lazy">
+        </figure>
+        <div>
+          <span class="tag" style="color:var(--brand);font-weight:700;font-size:.82rem;letter-spacing:.18em;">关于天美麻辣豆腐传媒</span>
+          <h2>一支把内容当作手艺的团队</h2>
+          <p>天美麻辣豆腐传媒起步于一次小型美食纪录拍摄，团队从三人扩充到如今的策划、导演、摄影、剪辑与运营小组。我们不追逐短期热度，更关心内容能否在半年之后依然被搜索到、被反复观看。</p>
+          <p>在协作方式上，我们习惯把客户当作共同创作者。前期访谈尽可能贴近真实场景，脚本阶段就与投放负责人对齐目标，拍摄现场保留机动空间，后期则重视字幕与节奏的可读性。</p>
+          <ul class="checklist">
+            <li>自有摄影棚与常备灯光设备，支持小体量高频拍摄。</li>
+            <li>内容档案沉淀：选题库、素材库与脚本模板持续复用。</li>
+            <li>项目顾问制，每个项目配备固定内容负责人对接全程。</li>
+            <li>明确的交付清单与时间节点，减少沟通成本与返工。</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 style="margin-top:2.6rem;">发展脉络</h3>
+      <ul class="timeline">
+        <li><b>2016</b><p>以美食短片切入内容市场，完成第一批本地餐饮品牌合作。</p></li>
+        <li><b>2019</b><p>组建独立后期小组，形成拍摄与剪辑分离的稳定生产流程。</p></li>
+        <li><b>2022</b><p>开设城市内容工作室，把业务拓展到生活方式与文旅方向。</p></li>
+        <li><b>2025</b><p>推出内容档案协作方式，为长期合作客户建立可更新的选题池。</p></li>
+        <li><b>2026</b><p>团队进一步聚焦短视频内容策划与品牌影像制作双核心能力。</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="section" id="process">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">合作流程</span>
+        <h2>四步走，让内容生产有据可依</h2>
+        <p>无论是单条产品内容还是季度内容规划，天美麻辣豆腐传媒都用同样的流程推进，确保每一次合作都能被清楚衡量。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card"><span class="icon-chip" aria-hidden="true">1</span>
+          <h3>需求访谈与目标对齐</h3>
+          <p>了解产品卖点、目标人群与已有素材，明确这次内容要解决的传播问题，输出一页纸的沟通纪要。</p>
+        </article>
+        <article class="card"><span class="icon-chip" aria-hidden="true">2</span>
+          <h3>选题策划与脚本确认</h3>
+          <p>提供选题方案与拍摄脚本，说明每条内容的开场设计、信息顺序与镜头安排，确认后再进入执行。</p>
+        </article>
+        <article class="card"><span class="icon-chip" aria-hidden="true">3</span>
+          <h3>拍摄执行与后期制作</h3>
+          <p>现场按分镜推进并保留机动补拍，后期完成剪辑、字幕、音效与调色，交付前提供两轮修改。</p>
+        </article>
+        <article class="card"><span class="icon-chip" aria-hidden="true">4</span>
+          <h3>分发建议与复盘优化</h3>
+          <p>给出发布节奏与封面标题建议，回收平台数据形成复盘报告，为下一阶段的内容方向提供依据。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-alt" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">常见问题</span>
+        <h2>合作前常被问到的几个问题</h2>
+        <p>如果这里没有覆盖你的疑问，可以通过页面下方的方式直接联系我们，内容顾问会在一个工作日内回复。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">天美麻辣豆腐传媒主要服务哪些类型的客户？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner">我们主要服务餐饮门店、生活方式消费品牌、本地文旅项目以及希望长期经营内容账号的创作者。无论客户规模大小，都会以内容档案的方式推进合作，保证选题与视觉风格前后一致。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一个项目通常需要多长时间交付？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner">单条短视频从脚本确认到交付约需 5 至 8 个工作日；品牌影像项目视拍摄天数与后期复杂度确定，通常在 15 至 25 个工作日之间。若需要紧急发布，可在前期沟通时说明排期需求。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">拍摄是否包含场地与演员协调？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner">包含。我们会在脚本确认阶段同步给出场地与出镜人员的建议方案，并提供备选选项，避免因单一场地受限影响拍摄进度。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">交付后是否支持修改？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner">每条成片包含两轮修改，修改范围以确认的脚本与段落调整为主。若涉及方向性重拍，我们会提前评估工作量并另行沟通。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">成片素材的版权归属如何约定？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner">项目成片及原始素材的使用权按合同约定归客户所有，天美麻辣豆腐传媒保留在作品集与案例展示中使用的权利，具体条款会在合作前明确说明。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>聊聊你的内容计划</h2>
+          <p>把目标、时间与预算范围告诉我们，天美麻辣豆腐传媒会提供一份可执行的内容建议，帮助你判断从哪里开始最有效率。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap;">
+          <button class="btn btn-ghost" type="button" id="copyLink">复制页面链接</button>
+          <a class="btn btn-primary" href="mailto:hello@tianmei-mala.cn" style="background:#fff;color:var(--brand-deep);box-shadow:none;">发送需求邮件</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="#home">
+          <span class="logo-mark" aria-hidden="true">麻</span>
+          <span class="logo-text">天美麻辣豆腐传媒<small>CONTENT STUDIO</small></span>
+        </a>
+        <p style="font-size:.9rem;color:#a9a4b6;">天美麻辣豆腐传媒专注短视频内容策划、品牌影像制作与达人账号运营，用稳定的内容生产能力陪伴品牌长期成长。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#services">内容服务</a></li>
+          <li><a href="#works">代表作品</a></li>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#process">合作流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li><a href="mailto:hello@tianmei-mala.cn">hello@tianmei-mala.cn</a></li>
+          <li>四川 · 成都内容制作基地</li>
+          <li>工作日 09:30 — 18:30</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 天美麻辣豆腐传媒 保留所有权利</span>
+      <span>短视频内容策划 · 品牌影像制作 · 达人账号运营</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 作品筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var items = Array.prototype.slice.call(document.querySelectorAll('#workList .work-item'));
+  var search = document.getElementById('workSearch');
+  var emptyHint = document.getElementById('emptyHint');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (search.value || '').trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(item){
+      var cat = item.getAttribute('data-cat');
+      var key = (item.getAttribute('data-key') + ' ' + item.textContent).toLowerCase();
+      var okCat = (activeFilter === 'all') || (cat === activeFilter);
+      var okKey = (!q) || key.indexOf(q) > -1;
+      var visible = okCat && okKey;
+      item.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyHint.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* 点赞 & 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var isOn = btn.getAttribute('aria-pressed') === 'true';
+      var num = btn.querySelector('b');
+      var n = parseInt(num.getAttribute('data-count'), 10);
+      n = isOn ? n - 1 : n + 1;
+      num.setAttribute('data-count', n);
+      num.textContent = n;
+      btn.setAttribute('aria-pressed', isOn ? 'false' : 'true');
+      btn.classList.toggle('liked', !isOn);
+      showToast(isOn ? '已取消喜欢' : '已加入喜欢列表');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var isOn = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', isOn ? 'false' : 'true');
+      btn.classList.toggle('saved', !isOn);
+      btn.textContent = isOn ? '☆ 收藏' : '★ 已收藏';
+      showToast(isOn ? '已取消收藏' : '已收藏该作品');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.style.maxHeight = expanded ? '0px' : (panel.scrollHeight + 'px');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('页面链接已复制'); }catch(e){ showToast('请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
